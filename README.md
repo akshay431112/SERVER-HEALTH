@@ -42,7 +42,7 @@ This tool helps in identifying resource utilization and provides alerts when usa
 
 ### 1. Clone the Repository
 
-git clone https://github.com/your-username/server-health-monitor.git  
+git clone https://github.com/akshay431112/SERVER-HEALTH.git  
 cd server-health-monitor  
 
 ### 2. Install Dependencies
